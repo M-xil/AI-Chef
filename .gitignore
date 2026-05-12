@@ -1,0 +1,90 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+htmlcov/
+
+# Virtual environments managed by uv or other tools
+.venv/
+venv/
+env/
+ENV/
+
+# uv and Python packaging outputs
+.python-version
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE and editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+temp/
+
+# Large local installers and binary packages
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.iso
+
+# LangGraph local runtime state
+.langgraph_api/
+*.pckl
+*.pickle
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Jupyter runtime artifacts
+.ipynb_checkpoints/
+
+# Node / frontend dependencies and build output
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.turbo/
+.vercel/
+
+# Local package manager caches
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
